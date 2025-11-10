@@ -1,0 +1,22 @@
+# MySQL data
+mysql_data/
+
+# Environment variables (contains sensitive credentials)
+.env
+
+# Docker volumes
+volumes/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
